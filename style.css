@@ -1,0 +1,161 @@
+/* Umum */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20;
+  background-color: #46343456;
+  color: #000000;
+}
+
+/* Navbar */
+.main-header {
+  background-color: #11b1ca;
+  color: rgb(243, 240, 251);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: rgb(243, 237, 237);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Bagian utama */
+.section {
+  padding: 50px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* Tentang Saya */
+.about {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #131313;
+}
+
+/* Formulir */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+button {
+  background-color: #1211ca;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+button:hover {
+  background-color: #a31313;
+}
+
+.about-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+}
+
+/* Gaya untuk gambar */
+.hero-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;     /* Membuat gambar bulat */
+  object-fit: cover;      /* Agar isi gambar proporsional */
+  background-color: transparent; /* Background transparan */
+  border: 4px solid rgba(255, 255, 255, 0.3); /* Garis pinggir transparan (opsional) */
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2); /* Efek bayangan lembut */
+}
+
+/* Skills */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin: 3rem 20px;
+}
+
+.skill {
+  background-color: #df5f54;
+  padding: 2rem 1rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+}
+
+.skill i {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.fa-html5 {
+  color: #e34f26;
+}
+
+.fa-css3-alt {
+  color: #1572b6;
+}
+
+.fa-js-square {
+  color: #f7df1e;
+}
+
+.fa-react {
+  color: #61dafb;
+}
+
+/* Footer */
+footer {
+  background-color: #1211ca;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  margin-top: 50px;
+}
+footer a {
+  color: #181817;
+  text-decoration: none;
+}
